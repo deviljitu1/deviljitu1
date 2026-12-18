@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <clipPath id="head"><ellipse cx="200" cy="205" rx="125" ry="155"/></clipPath>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0" stop-color="#1b2a6b"/><stop offset="1" stop-color="#070b1f"/>
+    </radialGradient>
+    <radialGradient id="red" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#ff4d4d"/><stop offset="1" stop-color="#b3121b"/>
+    </radialGradient>
+  </defs>
+  <style>
+    @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
+    @keyframes glow { 0%,100%{opacity:.5} 50%{opacity:1} }
+    .mask{animation:float 3.5s ease-in-out infinite}
+    .halo{animation:glow 3.5s ease-in-out infinite}
+  </style>
+  <rect width="400" height="400" rx="40" fill="url(#bg)"/>
+  <circle class="halo" cx="200" cy="205" r="175" fill="none" stroke="#e23636" stroke-width="3" opacity=".6"/>
+  <g class="mask">
+    <ellipse cx="200" cy="205" rx="125" ry="155" fill="url(#red)"/>
+    <g clip-path="url(#head)" stroke="#12121a" stroke-width="2.2" fill="none" opacity=".85">
+      <path d="M200 50V360M200 205L60 90M200 205L340 90M200 205L60 330M200 205L340 330M200 205L70 205M200 205L330 205"/>
+      <path d="M200 205m-40 0a40 40 0 1 0 80 0a40 40 0 1 0-80 0"/>
+      <path d="M200 205m-80 0a80 80 0 1 0 160 0a80 80 0 1 0-160 0"/>
+      <path d="M200 205m-120 0a120 120 0 1 0 240 0a120 120 0 1 0-240 0"/>
+    </g>
+    <path d="M95 190C120 150 165 170 178 215C150 245 105 235 95 190Z" fill="#fff" stroke="#12121a" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M305 190C280 150 235 170 222 215C250 245 295 235 305 190Z" fill="#fff" stroke="#12121a" stroke-width="7" stroke-linejoin="round"/>
+    <ellipse cx="200" cy="205" rx="125" ry="155" fill="none" stroke="#12121a" stroke-width="5"/>
+  </g>
+</svg>

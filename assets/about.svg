@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="400" viewBox="0 0 830 400">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#121a3a"/><stop offset=".6" stop-color="#0f1424"/><stop offset="1" stop-color="#2a1030"/></linearGradient>
+<radialGradient id="bg"><stop offset="0" stop-color="#1b2a6b"/><stop offset="1" stop-color="#070b1f"/></radialGradient>
+<radialGradient id="body" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#ff5555"/><stop offset="1" stop-color="#a80f18"/></radialGradient>
+<clipPath id="r"><rect width="830" height="400" rx="16"/></clipPath>
+<linearGradient id="bd" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#e23636"/><stop offset="1" stop-color="#3a56e0"/></linearGradient>
+<radialGradient id="mg"><stop offset="0" stop-color="#f3e9c6" stop-opacity=".45"/><stop offset="1" stop-color="#f3e9c6" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+.h{font:700 28px 'Segoe UI', Helvetica, Arial, sans-serif;fill:#fff}.p{font:15.5px 'Segoe UI', Helvetica, Arial, sans-serif;fill:#c9d4ec}.p b{font-weight:700;fill:#fff}.li{font:15px 'Segoe UI', Helvetica, Arial, sans-serif;fill:#dfe6f5}.li b{font-weight:700;fill:#fff}
+.q{font:italic 14.5px 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8b98b5}.cap{font:700 12px 'Courier New',monospace;fill:#8b98b5;letter-spacing:1px}
+.mask{animation:float 3.5s ease-in-out infinite}.halo{animation:glow 3.5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}@keyframes glow{0%,100%{opacity:.4}50%{opacity:.9}}
+.moon{animation:glow 5s ease-in-out infinite}</style>
+<g clip-path="url(#r)">
+<rect width="830" height="400" fill="url(#sky)"/>
+<g fill="#0a0d1a" opacity=".75"><rect x="300" y="330" width="46" height="70"/><rect x="352" y="300" width="38" height="100"/><rect x="396" y="340" width="54" height="60"/><rect x="458" y="292" width="40" height="108"/><rect x="506" y="326" width="58" height="74"/><rect x="572" y="310" width="36" height="90"/><rect x="616" y="342" width="60" height="58"/><rect x="684" y="298" width="44" height="102"/><rect x="736" y="330" width="60" height="70"/></g>
+<g stroke="#e23636" fill="none" opacity=".3" stroke-width="1"><path d="M830 0L700 0M830 0L712 50M830 0L748 96M830 0L800 130M830 0L830 140"/><path d="M800 0Q796 32 830 34M760 0Q754 64 830 66M720 0Q712 96 830 98"/></g>
+<rect width="830" height="3" fill="#e23636" opacity=".8"/>
+<g class="moon">
+<circle cx="72" cy="52" r="52" fill="url(#mg)"/>
+<circle cx="72" cy="52" r="22" fill="#f3e9c6"/>
+<circle cx="64" cy="46" r="4.5" fill="#d9cc9f" opacity=".8"/><circle cx="80" cy="60" r="5.5" fill="#d9cc9f" opacity=".7"/><circle cx="78" cy="42" r="2.5" fill="#d9cc9f" opacity=".8"/>
+</g>
+<g fill="#f3e9c6"><circle cx="140" cy="30" r="1.4" opacity=".8"/><circle cx="188" cy="58" r="1.1" opacity=".6"/><circle cx="236" cy="26" r="1.5" opacity=".8"/><circle cx="270" cy="62" r="1" opacity=".6"/><circle cx="30" cy="110" r="1.2" opacity=".6"/></g>
+<g transform="translate(40 80) scale(.62)">
+<circle class="halo" cx="200" cy="205" r="175" fill="none" stroke="#e23636" stroke-width="4" opacity=".6"/>
+
+  <defs>
+    <clipPath id="head"><ellipse cx="200" cy="205" rx="125" ry="155"/></clipPath>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0" stop-color="#1b2a6b"/><stop offset="1" stop-color="#070b1f"/>
+    </radialGradient>
+    <radialGradient id="red" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#ff4d4d"/><stop offset="1" stop-color="#b3121b"/>
+    </radialGradient>
+  </defs>
+  <style>
+    @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
+    @keyframes glow { 0%,100%{opacity:.5} 50%{opacity:1} }
+    .mask{animation:float 3.5s ease-in-out infinite}
+    .halo{animation:glow 3.5s ease-in-out infinite}
+  </style>
+  
+  
+  <g class="mask">
+    <ellipse cx="200" cy="205" rx="125" ry="155" fill="url(#red)"/>
+    <g clip-path="url(#head)" stroke="#12121a" stroke-width="2.2" fill="none" opacity=".85">
+      <path d="M200 50V360M200 205L60 90M200 205L340 90M200 205L60 330M200 205L340 330M200 205L70 205M200 205L330 205"/>
+      <path d="M200 205m-40 0a40 40 0 1 0 80 0a40 40 0 1 0-80 0"/>
+      <path d="M200 205m-80 0a80 80 0 1 0 160 0a80 80 0 1 0-160 0"/>
+      <path d="M200 205m-120 0a120 120 0 1 0 240 0a120 120 0 1 0-240 0"/>
+    </g>
+    <path d="M95 190C120 150 165 170 178 215C150 245 105 235 95 190Z" fill="#fff" stroke="#12121a" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M305 190C280 150 235 170 222 215C250 245 295 235 305 190Z" fill="#fff" stroke="#12121a" stroke-width="7" stroke-linejoin="round"/>
+    <ellipse cx="200" cy="205" rx="125" ry="155" fill="none" stroke="#12121a" stroke-width="5"/>
+  </g>
+
+</g>
+<text class="cap" x="165" y="338" text-anchor="middle">WEB-SLINGING CODE</text>
+<text class="cap" x="165" y="356" text-anchor="middle" opacity=".7">ONE COMMIT AT A TIME</text>
+<rect x="318" y="44" width="4" height="30" fill="#e23636"/>
+<text class="h" x="334" y="70">Origin Story</text>
+<text class="p" x="320" y="112">Hi, I'm <tspan font-weight="700" fill="#fff">Nahush Patel</tspan>, a developer and digital marketer</text>
+<text class="p" x="320" y="134">from <tspan font-weight="700" fill="#fff">India</tspan>, bitten by the bug of combining <tspan font-weight="700" fill="#fff">tech</tspan>,</text>
+<text class="p" x="320" y="156"><tspan font-weight="700" fill="#fff">AI</tspan> and <tspan font-weight="700" fill="#fff">marketing</tspan> to build things that help businesses grow.</text>
+<circle cx="328" cy="195" r="3.5" fill="#e23636"/><text class="li" x="342" y="200">Building responsive sites and modern web apps</text>
+<circle cx="328" cy="227" r="3.5" fill="#e23636"/><text class="li" x="342" y="232">Exploring Antigravity, OpenAI Codex and Lovable</text>
+<circle cx="328" cy="259" r="3.5" fill="#e23636"/><text class="li" x="342" y="264">Automating workflows with n8n and AI APIs</text>
+<circle cx="328" cy="291" r="3.5" fill="#e23636"/><text class="li" x="342" y="296">SEO, Google Ads, Meta Ads and analytics</text>
+<circle cx="328" cy="323" r="3.5" fill="#e23636"/><text class="li" x="342" y="328">E-commerce growth, SaaS and scalable products</text>
+<rect x="320" y="352" width="3" height="22" fill="#e23636" opacity=".8"/>
+<text class="q" x="334" y="368">Build. Automate. Experiment. Learn. Repeat.</text>
+<g>
+<animateTransform attributeName="transform" type="rotate" values="-34 610 0;34 610 0;-34 610 0" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="4s" repeatCount="indefinite"/>
+<line x1="610" y1="0" x2="610" y2="238" stroke="#dfe6f5" stroke-width="1.6" opacity=".85"/>
+<g transform="translate(610 238) scale(1.1)">
+<g stroke="#ff6b6b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-8 18L-24 8L-34 22M-9 24L-28 24L-38 38M-8 30L-24 40L-30 54M-6 35L-14 48L-16 60"/><path d="M8 18L24 8L34 22M9 24L28 24L38 38M8 30L24 40L30 54M6 35L14 48L16 60"/></g>
+<ellipse cx="0" cy="26" rx="13" ry="17" fill="url(#body)" stroke="#12121a" stroke-width="2"/>
+<path d="M0 10V42M-9 20L9 20M-10 30L10 30" stroke="#12121a" stroke-width="1.2" opacity=".7"/>
+<circle cx="0" cy="8" r="8" fill="url(#body)" stroke="#12121a" stroke-width="2"/>
+<ellipse cx="-3.4" cy="7" rx="2.4" ry="3" fill="#fff" stroke="#12121a"/><ellipse cx="3.4" cy="7" rx="2.4" ry="3" fill="#fff" stroke="#12121a"/>
+</g></g>
+</g>
+<rect x=".5" y=".5" width="829" height="399" rx="16" fill="none" stroke="url(#bd)" stroke-opacity=".7"/>
+</svg>

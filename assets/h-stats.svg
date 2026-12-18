@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="64" viewBox="0 0 830 64">
+<defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#e23636"/><stop offset=".55" stop-color="#3a56e0" stop-opacity=".7"/><stop offset="1" stop-color="#3a56e0" stop-opacity="0"/></linearGradient></defs>
+<style>.n{font:700 13px 'Cascadia Code', 'Courier New', monospace;fill:#e23636}.t{font:700 28px 'Segoe UI', Helvetica, Arial, sans-serif;fill:#e6edf3;letter-spacing:.3px}.g{font:12px 'Cascadia Code', 'Courier New', monospace;fill:#8b98b5}
+@keyframes s{from{transform:scaleX(0)}to{transform:scaleX(1)}}.ln{transform-origin:0 0;animation:s 1.2s ease-out both}</style>
+<text class="n" x="2" y="22">03</text>
+<text class="t" x="2" y="52">GitHub Activity</text>
+<text class="g" x="830" y="52" text-anchor="end">// spidey-sense</text>
+<rect class="ln" x="0" y="60" width="830" height="2" fill="url(#l)"/>
+<polygon points="0,60 46,60 40,62 0,62" fill="#e23636"/>
+</svg>
