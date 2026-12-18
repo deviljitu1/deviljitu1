@@ -1,10 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="830" height="64" viewBox="0 0 830 64">
-<defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#e23636"/><stop offset=".55" stop-color="#3a56e0" stop-opacity=".7"/><stop offset="1" stop-color="#3a56e0" stop-opacity="0"/></linearGradient></defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="74" viewBox="0 0 830 74">
+<defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#e23636"/><stop offset=".55" stop-color="#3a56e0" stop-opacity=".7"/><stop offset="1" stop-color="#3a56e0" stop-opacity="0"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a1f3a"/><stop offset="1" stop-color="#0f1424"/></linearGradient>
+<linearGradient id="bd" x1="0" x2="1"><stop offset="0" stop-color="#e23636"/><stop offset="1" stop-color="#3a56e0"/></linearGradient>
+<clipPath id="r"><rect width="830" height="74" rx="14"/></clipPath></defs>
 <style>.n{font:700 13px 'Cascadia Code', 'Courier New', monospace;fill:#e23636}.t{font:700 28px 'Segoe UI', Helvetica, Arial, sans-serif;fill:#e6edf3;letter-spacing:.3px}.g{font:12px 'Cascadia Code', 'Courier New', monospace;fill:#8b98b5}
 @keyframes s{from{transform:scaleX(0)}to{transform:scaleX(1)}}.ln{transform-origin:0 0;animation:s 1.2s ease-out both}</style>
-<text class="n" x="2" y="22">04</text>
-<text class="t" x="2" y="52">Currently Exploring</text>
-<text class="g" x="830" y="52" text-anchor="end">// training montage</text>
-<rect class="ln" x="0" y="60" width="830" height="2" fill="url(#l)"/>
-<polygon points="0,60 46,60 40,62 0,62" fill="#e23636"/>
+<rect width="830" height="74" rx="14" fill="url(#bg)"/>
+<g clip-path="url(#r)"><path d="M830 0L830.0 125.0M830 0L783.2 115.9M830 0L741.6 88.4M830 0L714.1 46.8M830 0L705.0 0.0M830.0 30.0Q825.1 25.3 818.8 27.8Q815.8 21.5 808.8 21.2Q808.5 14.2 802.2 11.2Q804.7 4.9 800.0 0.0M830.0 60.0Q820.2 50.7 807.5 55.6Q801.5 43.0 787.6 42.4Q787.0 28.5 774.4 22.5Q779.3 9.8 770.0 0.0M830.0 90.0Q815.2 76.0 796.3 83.4Q787.3 64.5 766.4 63.6Q765.5 42.7 746.6 33.7Q754.0 14.8 740.0 0.0M830.0 120.0Q810.3 101.3 785.0 111.3Q773.0 86.1 745.1 84.9Q743.9 57.0 718.7 45.0Q728.7 19.7 710.0 0.0" fill="none" stroke="#e23636" stroke-width="1" opacity="0.4"/></g>
+<rect x=".5" y=".5" width="829" height="73" rx="14" fill="none" stroke="url(#bd)" stroke-opacity=".6"/>
+<text class="n" x="22" y="26">04</text>
+<text class="t" x="22" y="58">Currently Exploring</text>
+<text class="g" x="808" y="58" text-anchor="end">// training montage</text>
+<rect class="ln" x="22" y="66" width="786" height="2" fill="url(#l)"/>
 </svg>

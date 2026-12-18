@@ -6,7 +6,7 @@
   </a>
 </p>
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 <p align="center"><img src="./assets/about.svg" width="100%" alt="About Nahush Patel: developer and digital marketer from India, building responsive sites, exploring Antigravity, OpenAI Codex and Lovable, automating workflows with n8n, working in SEO, Google Ads and Meta Ads, and growing e-commerce and SaaS products." /></p>
 
@@ -17,7 +17,7 @@
   <a href="https://x.com/JITUP99288196"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
 </p>
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 <img src="./assets/h-stack.svg" alt="Tech Stack" width="100%" />
 
