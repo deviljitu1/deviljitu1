@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:e23636,50:b3121b,100:1b2a6b&height=230&section=header&text=Nahush%20Patel&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Your%20friendly%20neighbourhood%20developer&descAlignY=60&descSize=20" alt="header" />
-</p>
+<p align="center"><img src="./assets/header.svg" width="100%" alt="Nahush Patel, your friendly neighbourhood developer" /></p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
