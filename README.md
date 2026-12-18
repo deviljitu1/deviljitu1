@@ -29,11 +29,11 @@
 
 <p align="center">
   <a href="https://get5star.in"><img src="./assets/p1.svg" width="49%" alt="Get5Star" /></a>
-  <a href="https://nahushpatel.in"><img src="./assets/p2.svg" width="49%" alt="Portfolio" /></a>
+  <a href="https://www.purplecube.in/"><img src="./assets/p2.svg" width="49%" alt="Purple Cube" /></a>
 </p>
 <p align="center">
-  <a href="https://deviljitu1.github.io/Tindog/"><img src="./assets/p3.svg" width="49%" alt="TinDog" /></a>
-  <img src="./assets/p4.svg" width="49%" alt="Workflow Automation" />
+  <a href="https://chiacafe.in/"><img src="./assets/p3.svg" width="49%" alt="Chia Cafe" /></a>
+  <a href="http://dealdock.io/"><img src="./assets/p4.svg" width="49%" alt="DealDock" /></a>
 </p>
 
 <br/>
@@ -41,19 +41,15 @@
 <img src="./assets/h-stats.svg" alt="GitHub Activity" width="100%" />
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=deviljitu1&show_icons=true&hide_rank=true&hide=stars,issues&count_private=true&hide_border=true&bg_color=0f1424&title_color=e23636&icon_color=3a56e0&text_color=e6edf3" alt="GitHub Stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=deviljitu1&layout=compact&hide_border=true&bg_color=0f1424&title_color=e23636&text_color=e6edf3" alt="Top Languages" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api?username=deviljitu1&show_icons=true&hide_rank=true&hide=stars,issues&count_private=true&line_height=29&icon_color=3a56e0&hide_border=false&border_color=3a56e0&border_radius=14&bg_color=0f1424&title_color=e23636&text_color=e6edf3&card_width=410" alt="GitHub Stats" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=deviljitu1&layout=compact&hide_border=false&border_color=3a56e0&border_radius=14&bg_color=0f1424&title_color=e23636&text_color=e6edf3&card_width=410" alt="Top Languages" width="49%" />
 </p>
 
 <br/>
 
 <img src="./assets/h-now.svg" alt="Currently Exploring" width="100%" />
 
-- AI-assisted development with Antigravity and OpenAI Codex
-- Full-stack apps with React, Next.js and Supabase
-- n8n automation and AI agent integrations
-- SaaS products and subscription business models
-- E-commerce marketing, SEO, analytics and conversion optimisation
+<p align="center"><img src="./assets/exploring.svg" width="100%" alt="Currently exploring: AI-assisted development with Antigravity and OpenAI Codex, full-stack apps with React, Next.js and Supabase, n8n automation and AI agents, SaaS products and subscription models, and e-commerce marketing with SEO, analytics and conversion optimisation." /></p>
 
 <br/>
 
